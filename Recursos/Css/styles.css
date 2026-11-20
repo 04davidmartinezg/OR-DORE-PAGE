@@ -316,8 +316,10 @@ h1 { font-size: clamp(38px, 4.2vw, 62px); letter-spacing: -1.5px; }
   .gallery figure.en-vista { animation: none; }
   .product-link .catalog-image,
   .collection-card .catalog-image { transition: transform .9s ease-in-out, filter .9s ease-in-out; }
+  .ficha .catalog-image { transition: transform .9s ease-in-out, filter .9s ease-in-out; }
   .product-link:hover .catalog-image,
   .collection-card:hover .catalog-image { filter: brightness(.98); outline: none; }
+  .ficha .catalog-image:hover { transform: scale(1.06); filter: brightness(1.06); }
 }
 @media (max-width: 760px) {
   .page-section { padding: 42px 6% 56px; }
