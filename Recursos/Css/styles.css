@@ -1,5 +1,15 @@
 /* Paleta de OR DORÉ */
-:root { --gold: #D4AF37; --ivory: #F5E9D3; --sand: #D8C3A5; --coffee: #4A2C20; --black: #0B0B0B; --line: rgba(74, 44, 32, .22); }
+:root {
+  --gold: #D4AF7C;
+  --ivory: #F7F3ED;
+  --sand: #DCCCB8;
+  --coffee: #353126;
+  --black: #1A1A1A;
+  --olive: #8B8A6B;
+  --line: rgba(78, 72, 50, .22);
+  --soft-line: rgba(139, 138, 107, .28);
+  --papel: url("../imagenes/papel.svg");
+}
 /* Ajustes globales y tipografía base. */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 110px; }
@@ -104,7 +114,7 @@ footer p, footer > a:last-child { font-size: 12px; margin: 0; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
-/* Menú desplegable: variante experimental, sin animaciones. */
+/* Menú desplegable para las páginas interiores. */
 .menu-toggle { display: block; padding: 9px 16px; color: var(--coffee); background: transparent; border: 1px solid var(--line); font-size: 13px; }
 .menu-toggle[aria-expanded="true"] { background: var(--sand); }
 #navigation { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 20px 6%; background: var(--ivory); border-bottom: 1px solid var(--line); box-shadow: 0 12px 24px #4a2c2014; max-height: calc(100svh - 100px); overflow-y: auto; }
@@ -124,8 +134,7 @@ footer p, footer > a:last-child { font-size: 12px; margin: 0; }
 .product-link:hover .catalog-image, .collection-card:hover .catalog-image { outline:1px solid var(--gold); transform: scale(1.06); }
 .product-card:hover .catalog-image, .collection-card:hover .catalog-image, .gallery figure:hover img { transform: scale(1.06); filter: brightness(1.06); }
 #navigation .collection-menu { position:relative; }
-/* Colores y tipografía de la marca. */
-:root { --ivory: #F7F3ED; --sand: #DCCCB8; --gold: #D4AF7C; --black: #1A1A1A; --coffee: #353126; --olive: #8B8A6B; --line: rgba(78, 72, 50, .22); }
+/* Tipografía de la marca. */
 body,
 .eyebrow { font-family: Montserrat, Arial, sans-serif; }
 h1,
@@ -267,7 +276,6 @@ footer { background: var(--sand); color: var(--black); border-top: 1px solid var
   .trail { margin-bottom: 22px; }
 }
 /* Textura de fondo. */
-:root { --papel: url("../imagenes/papel.svg"); }
 body { background-image: var(--papel); background-size: 150px 150px; }
 .home { background-image: var(--papel), radial-gradient(ellipse at center, #D8C3A5, var(--ivory) 55%, #eee3d4); background-size: 150px 150px, cover; }
 .photo-actions button { background-color: var(--ivory); }
